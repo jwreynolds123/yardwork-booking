@@ -225,10 +225,10 @@ var JACOB_SMS = "+18087961566";
 // day, then push — a removed code stops working. pct = percent off the total.
 var COUPONS = { "CHERISE20": { pct: 20, phone: "8084987557", note: "Nov 2 job cut short when the wacker died; she paid full price anyway" } }; // The note rides along in the booking text so the reason for the code is visible on the booking.
 var DEC = {
-  BOOKED: {5:1,7:1,10:1,11:1,17:1}, // 11 Janet, 17 Patti (source only — push on Jacob's word)
+  BOOKED: {5:1,7:1,10:1,11:1,12:1,17:1}, // booked days render unavailable, no details
   UNAVAIL: {1:1,2:1,3:1,4:1,6:1,8:1,9:1,14:1,15:1,21:1,22:1,28:1,29:1}, // closed days
   PENDING: {}, // none pending
-  AVAILABLE: {12:1,13:1,16:1,18:1,19:1,20:1,23:1,24:1,25:1,26:1,27:1,30:1,31:1} // Wednesday-Sunday per Jacob's Dec 3, 2026 word. 25 (Christmas Day) left open per his stated availability — flagged to him Dec 3; his word closes it.
+  AVAILABLE: {13:1,16:1,18:1,19:1,20:1,23:1,24:1,25:1,26:1,27:1,30:1,31:1} // Wednesday-Sunday per Jacob's Dec 3, 2026 word. 25 (Christmas Day) left open per his stated availability — flagged to him Dec 3; his word closes it.
 };
 var _now = new Date();
 var TODAY_DEC = (_now.getFullYear()===2026 && _now.getMonth()===11) ? _now.getDate() : 0;
